@@ -4,6 +4,8 @@ Medical student at the University of Sydney and independent researcher, based in
 Australia. I work on the geometry of high-dimensional systems in biology, and I build
 open-source tooling for AI coding agents.
 
+**New here?** [Dimensional Unification](https://github.com/todd866/dimensional-unification) explains the idea behind my research in plain words and lists the related repositories.
+
 ### Peer-reviewed research
 
 Theoretical biology and information geometry, published in *BioSystems* (Elsevier). Each repo
